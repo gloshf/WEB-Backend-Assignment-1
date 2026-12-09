@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8" />
+	<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+	<title>
+		MovieVerse | Movies
+	</title>
+	<link rel="icon" href="images/site_icon_transparent.png">
+	<link href="https://fonts.googleapis.com" rel="preconnect" />
+	<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap"
+		rel="stylesheet" />
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+	<link href="css/style.css" rel="stylesheet" />
+
+	<link rel="stylesheet" href="css/final-features.css">
+	<script src="js/theme.js" defer></script>
+	<script src="js/auth.js" defer></script>
+</head>
+
+<body>
+	<header class="site-header">
+  <nav class="navbar navbar-expand-xl" aria-label="Main navigation">
+    <div class="container">
+      <a class="logo" href="index.html">
+        <span>MV</span> MovieVerse
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto nav-list">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="movies.html">Movies</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="ratings.html">Ratings</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="trailers.html">Trailers</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="reviews.html">Reviews</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html">Gallery</a>
+          </li>
+        </ul>
+        <div class="mv-nav-wrap" role="group" aria-label="Account and theme">
+          <button id="themeToggle" class="mv-nav-action" type="button" aria-label="Switch to light theme" aria-pressed="false">☾ Dark</button>
+          <a id="mvAuthLink" class="mv-nav-action" href="login.html">Sign In</a>
+          <a id="mvRegisterLink" class="mv-nav-action" href="register.html">Register</a>
+          <span id="mvWelcome" class="mv-welcome" hidden aria-live="polite"></span>
+          <button id="mvSignOut" class="mv-nav-action" type="button" hidden>Sign Out</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+	<main>
+		<section class="page-hero">
+			<div class="container">
+				<p class="eyebrow">
+					MOVIE DATABASE
+				</p>
+				<h1>
+					Explore the
+					<span>
+						movie world.
+					</span>
+				</h1>
+				<p>
+					Browse fictional movie entries by genre and discover their stories, casts and release information.
+				</p>
+			</div>
+		</section>
+		<section class="section-padding">
+			<div class="container">
+				<div class="catalog-toolbar">
+					<input type="search" id="movieSearch" class="form-control" placeholder="Search movies by title, genre or description..." aria-label="Search movies" autocomplete="off" />
+					<div class="filter-buttons" id="categoryFilters">
+						<button type="button" class="filter-btn active" data-category="all">All</button>
+						<button type="button" class="filter-btn" data-category="Action">Action</button>
+						<button type="button" class="filter-btn" data-category="Fantasy">Fantasy</button>
+						<button type="button" class="filter-btn" data-category="Drama">Drama</button>
+						<button type="button" class="filter-btn" data-category="History">History</button>
+						<button type="button" class="filter-btn" data-category="Romance">Romance</button>
+						<button type="button" class="filter-btn" data-category="Thriller">Thriller</button>
+						<button type="button" class="filter-btn" data-category="Horror">Horror</button>
+						<button type="button" class="filter-btn" data-category="Sci-Fi">Sci-Fi</button>
+					</div>
+					<p class="result-count" id="resultCount" aria-live="polite"></p>
+				</div>
+				<div class="movie-grid" id="movieGrid">
+
+					<article class="movie-card" data-category="Action">
+						<div class="movie-poster poster-b">
+							<img src="images/endgame.jpg" alt="Avengers: Endgame poster" loading="lazy">
+							<span>ACTION</span>
+							<strong>AVENGERS <br /> ENDGAME</strong>
+						</div>
+						<div class="movie-body">
+							<h2>Avengers: Endgame</h2>
+							<p>After the devastating events caused by Thanos, the Avengers come together once again. They must find a way to bring back their lost friends and save the universe.</p>
+							<div class="movie-meta">
+								<span>2019</span>
+								<span>&starf; 8.4</span>
+								<span>3h 1m</span>
+							</div>
+						</div>
+					</article>
+					<article class="movie-card" data-category="Fantasy">
+						<div class="movie-poster poster-c">
+							<img src="images/LORDOFRINGS.jpg" alt="The Lord of the Rings poster" loading="lazy">
+							<span>FANTASY</span>
+							<strong>THE LORD<br />OF THE RINGS:<br />THE RETURN OF THE KING</strong>
+						</div>
+						<div class="movie-body">
+							<h2>The Lord of the Rings: The Return of the King</h2>
+							<p>As armies mass for a final battle that will decide the fate of the world–and powerful, ancient forces of Light and Dark compete to determine the outcome–one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.</p>
+							<div class="movie-meta">
+								<span>2003</span>
+								<span>&starf; 9.2</span>
+								<span>3h 21m</span>
+							</div>
+						</div>
+					</article>
+					<article class="movie-card" data-category="Drama">
+						<div class="movie-poster poster-d">
+							<img src="images/lalaland.jpg" alt="La La Land poster" loading="lazy">
+							<span>DRAMA</span>
+							<strong>LA<br/>LA<br/>LAND</strong>
+						</div>
+						<div class="movie-body">
+							<h2>LA LA LAND</h2>
+							<p>A young actress and a jazz musician fall in love while chasing their dreams in Los Angeles. As their careers grow, they must choose between their relationship and their ambitions.</p>
+							<div class="movie-meta">
+								<span>2016</span>
+								<span>&starf; 8.0</span>
+								<span>2h 8m</span>
+							</div>
+						</div>
+					</article>
+					<article class="movie-card" data-category="History">
+						<div class="movie-poster poster-c">
+							<img src="images/7q.jpg" alt="7 Qaraqshy poster" loading="lazy">
+							<span>HISTORY</span>
+							<strong>7<br />QARAQSHY</strong>
+						</div>
+						<div class="movie-body">
+							<h2>7 Qaraqshy</h2>
+							<p>Seven pirates set out on a dangerous adventure in search of treasure. Along the way, they face enemies, unexpected challenges, and risks that test their courage and loyalty.</p>
+							<div class="movie-meta">
+								<span>2026</span>
+								<span>&starf; 7.4</span>
+								<span>2h</span>
+							</div>
+						</div>
+					</article>
+					<article class="movie-card" data-category="Romance">
+						<div class="movie-poster poster-c">
+							<img src="images/lovely-runner.jpeg" alt="Lovely Runner poster" loading="lazy">
+							<span>ROMANCE</span>
+							<strong>LOVELY<br />RUNNER</strong>
+						</div>
+						<div class="movie-body">
+							<h2>Lovely Runner</h2>
+							<p>A devoted fan travels back in time to save her favorite star from a tragic future. As she tries to change his fate, their relationship grows into a touching love story.</p>
+							<div class="movie-meta">
+								<span>2024</span>
+								<span>&starf; 8.6</span>
+								<span>16 episodes</span>
+							</div>
+						</div>
+					</article>
+					<article class="movie-card" data-category="Thriller">
+						<div class="movie-poster poster-d">
+							<img src="images/PARASITE.jpg" alt="Parasite poster" loading="lazy">
+							<span>THRILLER</span>
+							<strong>PARASITE</strong></div>
+						<div class="movie-body">
+							<h2>PARASITE</h2>
+							<p>All unemployed, Ki-taek’s family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.</p>
+							<div class="movie-meta">
+								<span>2019</span>
+								<span>&starf; 9.0</span>
+								<span>2h 13m</span>
+							</div>
+						</div>
+					</article>
+
+					<article class="movie-card" data-category="Horror">
+						<div class="movie-poster poster-c">
+							<img src="images/RESIDENTEVIL.jpg" alt="Resident Evil poster" loading="lazy">
+							<span>HORROR</span>
+							<strong>RESIDENT<br />EVIL</strong>
+						</div>
+						<div class="movie-body">
+							<h2>Resident Evil</h2>
+							<p>Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.</p>
+							<div class="movie-meta">
+								<span>2026</span>
+								<span>&starf; 7.6</span>
+								<span>1h 35m</span>
+							</div>
+						</div>
+					</article>
+					
+					<article class="movie-card" data-category="Sci-Fi">
+						<div class="movie-poster poster-c">
+							<img src="images/PROJECTHAILMARY.jpg" alt="Project Hail Mary poster" loading="lazy">
+							<span>SCIENCE-FICTION</span>
+							<strong>PROJECT<br />HAIL<br />MARY</strong>
+						</div>
+						<div class="movie-body">
+							<h2>Project Hail Mary</h2>
+							<p>Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction… but an unexpected friendship means he may not have to do it alone.</p>
+							<div class="movie-meta">
+								<span>2026</span>
+								<span>&starf; 8.6</span>
+								<span>2h 36m</span>
+							</div>
+						</div>
+					</article>
+				</div>
+				<p class="no-results" id="noResults">No movies match your search. Try another title or category.</p>
+			</div>
+		</section>
+		<section class="mv-section" id="mvApiSection" aria-labelledby="mvApiHeading">
+          <div class="container">
+            <div class="section-heading">
+              <p class="eyebrow">LIVE PUBLIC API</p>
+              <h2 id="mvApiHeading">Explore Studio Ghibli Films</h2>
+              <p>These movie cards are loaded dynamically using JavaScript fetch() and JSON, not hardcoded in the HTML.</p>
+            </div>
+            <div class="mv-controls">
+              <input id="mvApiSearch" class="form-control" type="search" placeholder="Search title, director, description..." aria-label="Search API movie data">
+              <select id="mvApiDirector" class="form-select" aria-label="Filter movies by director"><option value="">All directors</option></select>
+              <select id="mvApiSort" class="form-select" aria-label="Sort API movie results">
+                <option value="score">Top rated first</option>
+                <option value="title">Title A–Z</option>
+                <option value="year-desc">Newest first</option>
+                <option value="year-asc">Oldest first</option>
+              </select>
+              <button id="mvApiRefresh" class="mv-button" type="button">↻ Refresh / Retry</button>
+            </div>
+            <p id="mvApiCount" class="mv-api-count" aria-live="polite"></p>
+            <div id="mvApiStatus" class="mv-api-status" role="status" aria-live="polite">Loading movies…</div>
+            <div id="mvApiGrid" class="mv-api-grid" aria-live="polite"></div>
+            <p class="mv-api-attribution mt-3">Data: <a href="https://ghibliapi.vercel.app/" target="_blank" rel="noopener noreferrer">Studio Ghibli API</a>. Ratings shown are the API's Rotten Tomatoes scores, not MovieVerse user ratings.</p>
+          </div>
+        </section>
+	</main>
+	<footer class="site-footer">
+		<div class="container footer-flex">
+			<div>
+				<a class="logo footer-logo" href="index.html">
+					<span>
+						MV
+					</span>
+					MovieVerse
+				</a>
+				<p>
+					Discover. Watch. Review.
+				</p>
+			</div>
+			<div>
+				<address class="footer-contact">Project contact on GitHub:
+				    <a href="https://github.com/gloshf">gloshf</a>
+				  </address>
+				  <nav class="social-links" aria-label="Project links">
+				    <a href="https://github.com/gloshf/WEB-Frontend-Endterm">GitHub repository</a>
+				  </nav>
+			</div>
+			<p class="copyright">
+				&copy; 2026 MovieVerse. All rights reserved.
+			</p>
+		</div>
+	</footer>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+	</script>
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+	<script src="js/script.js"></script>
+	<script src="js/api.js"></script>
+</body>
+
+</html>
